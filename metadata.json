@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria Chronicles",
+  "description": "Persistent anime fantasy MMORPG for Discord and Web with turn-based combat, 11+ classes, dungeons, guilds, marketplace economy, and PvP arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
